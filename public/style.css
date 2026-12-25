@@ -19,7 +19,7 @@ a:hover{text-decoration-thickness:2px}
 .skip{position:absolute;left:-999px}.skip:focus{left:12px;top:12px;background:var(--ink);color:var(--on-ink);padding:8px 14px;z-index:9}
 
 /* continuous-feed paper: sprocket strips left and right */
-.sheet{--strip:46px;position:relative;max-width:1280px;margin:0 auto;background:var(--paper);padding:0 calc(var(--strip) + 38px);transition:background .3s}
+.sheet{--strip:46px;position:relative;overflow-x:clip;max-width:1280px;margin:0 auto;background:var(--paper);padding:0 calc(var(--strip) + 38px);transition:background .3s}
 .sheet::before,.sheet::after{content:"";position:absolute;top:0;bottom:0;width:var(--strip);background:radial-gradient(circle at 50% 50%,var(--hole) 0 7.5px,transparent 8.2px) 50% 0/100% 34px repeat-y}
 .sheet::before{left:0;border-right:1px dashed var(--hair)}.sheet::after{right:0;border-left:1px dashed var(--hair)}
 .perf{border:0;border-top:2px dashed var(--hair);margin:0 calc(-38px - var(--strip))}

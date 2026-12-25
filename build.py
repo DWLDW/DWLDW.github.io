@@ -122,7 +122,7 @@ def main():
     shutil.copy(ROOT / "src/style.css", OUT / "style.css"); shutil.copytree(ROOT / "img", OUT / "img")
     if G:
         for x in G.games: shutil.copy(ROOT.parent / "_facts/game-shots" / (x["img"] + ".webp"), OUT / "img")
-    (OUT / ".nojekyll").touch()
+    (OUT / ".nojekyll").touch(); (OUT / "fonts").mkdir(exist_ok=True); shutil.copy(ROOT / "src/OFL-IBM-Plex.txt", OUT / "fonts")
     (OUT / "404.html").write_text('<!doctype html><meta charset=utf-8><meta http-equiv=refresh content="0;url=/"><a href="/">DWLDW</a>', "utf-8")
     fonts(pages); print("built", sum(1 for _ in OUT.rglob("*.*")), "files")
 main()
