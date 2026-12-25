@@ -1,0 +1,4 @@
+.fontcache/
+fonts-src/
+__pycache__/
+src/games_private.py
