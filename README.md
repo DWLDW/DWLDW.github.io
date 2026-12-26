@@ -1,16 +1,21 @@
-# dwldw.github.io
+# Business systems and operations | DWLDW
 
-Portfolio site, printed like a three-part delivery slip. Static HTML in Korean, English and Chinese, with no framework and no tracking.
+[한국어](https://dwldw.github.io/) · [中文](https://dwldw.github.io/zh/) · [English](https://dwldw.github.io/en/)
 
-```
-python build.py      # needs fonttools + brotli and IBM Plex TTFs in ./fonts-src; writes ./public (committed, deployed as is)
-```
+A three-language professional profile and an anonymised case study on bringing assessments, attendance, lesson credits and reporting into one school platform.
 
-- `src/content.py`: all copy, three languages side by side
-- `src/facts.json`: the inspection lines, each reproducible in the linked repository
-- `src/style.css`, `build.py`: layout and generator
+## Publishing
 
-Built by directing AI coding agents. Code: MIT. Text and images: all rights reserved, except the IBM Plex fonts (SIL OFL 1.1).
+GitHub Pages serves the committed `public/` directory. There is no client-side script or analytics. Run `python -m http.server 8080 --directory public --bind 127.0.0.1` to preview it.
+
+To rebuild, install FontTools and Brotli and place the regular and bold IBM Plex Sans KR and SC TTF files in `fonts-src/`. Run `python build.py`. Translations live in `src/content.py`. The HTML generator uses `src/diagram.py` for the inline illustration. Preview both the home and platform pages in each language before publishing. The three 1200 × 630 link previews in `img/` are static assets.
+
+Built with AI coding tools. Code under MIT. Text and illustrations © DWLDW. IBM Plex fonts under the SIL Open Font License 1.1.
 
 ## 한국어
-3장 복사 납품서 모양의 포트폴리오입니다. 한·영·중 정적 페이지이며, 「검수 항목」에는 연결된 저장소에서 다시 확인할 수 있는 사실만 적습니다.
+
+구매영업, 교육기관 재무 관리, 업무시스템 기획·운영 경력을 소개합니다. 대표 사례는 내부 자료와 개인 정보를 제외하고 업무 흐름을 중심으로 정리했습니다. 공개 예제는 별도로 제작했습니다.
+
+## 中文
+
+本页介绍工业品采购服务、教育机构财务管理与业务系统规划运营经验。项目案例只说明业务流程，未披露内部资料及个人信息。公开示例独立制作。
